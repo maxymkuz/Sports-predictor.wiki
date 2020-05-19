@@ -1,1 +1,1 @@
-Welcome to the Sports-predictor wiki!
+Вітаю у Sports-predictor wiki!
